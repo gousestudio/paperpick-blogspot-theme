@@ -1,4 +1,4 @@
-# Paperpick Blogspot Blog Theme/Template
+# PaperPick Blogspot Blog Theme/Template
 ## License
 This project is licensed under the MIT License. 
 
